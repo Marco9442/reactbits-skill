@@ -1,6 +1,6 @@
 # React Bits Component Catalog
 
-221 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
+222 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
 
 Dependencies below summarize TS-TW metadata; the fetched variant is authoritative. Paths below use SKILL_DIR, the absolute directory containing SKILL.md. Run from the target project root.
 
@@ -175,7 +175,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **WakeSlider** — Thumbless range slider of thin bars where drag speed raises a wake behind the handle. (deps: motion)
 - **WarmTooltip** — Tooltip group where the first label waits, then its siblings open instantly while warm. (deps: react-dom,motion)
 
-## Backgrounds (65)
+## Backgrounds (66)
 
 - **AcidSquares** — A rolling field of glossy squares that ripples under two drifting colored lights. (deps: none)
 - **AeroShards** — Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges. (deps: vgpu)
@@ -212,6 +212,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **LightPillar** — A swirling pillar of light that ignites on load, leans toward the cursor and surges on click. (deps: none)
 - **LightRays** — Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow. (deps: none)
 - **LightTunnel** — A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor. (deps: none)
+- **LineSpiral** — Glowing lines that spiral down an endless 3D tunnel, brighten around the cursor and send a wave of light on click. (deps: none)
 - **LineWaves** — Fine lines that flow in silky waves while a band of light drifts through them. (deps: none)
 - **LiquidChrome** — Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves. (deps: none)
 - **LiquidEther** — A glowing liquid that swirls under the cursor, colored by how fast it flows. (deps: none)
