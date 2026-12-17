@@ -173,7 +173,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **RubberSegment** — Segmented control whose rubber thumb stretches across the gap and squashes into place. (deps: motion)
 - **ScrubField** — Number chip you drag to scrub, with rubber-band limits and click to type. (deps: motion)
 - **Shredder** — A list with a paper shredder at the bottom that cuts dragged rows into curling strips. (deps: react-dom)
-- **SignalOrb** — A voice indicator with drifting clouds that swirl while thinking and rise with speech. Connect an audio level or use the built-in rhythm. (deps: none)
+- **SignalOrb** — A voice orb that glows while listening, rolls a wave through its center while thinking and ripples with speech. Use a live audio level or the built-in rhythm. (deps: none)
 - **SlideCommit** — Slide-to-confirm handle that spins while your action runs and unfurls into a done pill. (deps: motion,@hugeicons/react,@hugeicons/core-free-icons)
 - **SlingButton** — Send button you pull back like a slingshot and release to fire. (deps: motion,@hugeicons/react,@hugeicons/core-free-icons)
 - **SloshGauge** — A vertical level meter with a calibrated scale and a liquid surface that settles as you drag. (deps: none)
