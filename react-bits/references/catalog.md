@@ -1,6 +1,6 @@
 # React Bits Component Catalog
 
-239 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
+240 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
 
 Dependencies below summarize TS-TW metadata; the fetched variant is authoritative. Paths below use SKILL_DIR, the absolute directory containing SKILL.md. Run from the target project root.
 
@@ -191,7 +191,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **WakeSlider** — Thumbless range slider of thin bars where drag speed raises a wake behind the handle. (deps: motion)
 - **WarmTooltip** — Tooltip group where the first label waits, then its siblings open instantly while warm. (deps: react-dom,motion)
 
-## Backgrounds (67)
+## Backgrounds (68)
 
 - **AcidSquares** — A rolling field of glossy squares that ripples under two drifting colored lights. (deps: none)
 - **AeroShards** — Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges. (deps: vgpu)
@@ -239,6 +239,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **MoltenMetal** — Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click. (deps: none)
 - **NeonGlyphs** — A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade. (deps: none)
 - **Orb** — A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor. (deps: none)
+- **ParticleRays** — Light rays inspired by Raycast. Hover to make particles sparkle or click to send a ripple. (deps: none)
 - **Particles** — A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction. (deps: none)
 - **PatternWaves** — A lit halftone surface of dots, lines or glyphs that moves like draped silk. (deps: ogl)
 - **PixelBlast** — Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor. (deps: none)
