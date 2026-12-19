@@ -1,6 +1,6 @@
 # React Bits Component Catalog
 
-240 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
+241 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
 
 Dependencies below summarize TS-TW metadata; the fetched variant is authoritative. Paths below use SKILL_DIR, the absolute directory containing SKILL.md. Run from the target project root.
 
@@ -87,7 +87,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **SwarmCursor** — A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons. (deps: none)
 - **TargetCursor** — A reticle cursor whose corner brackets snap around targets, matching their shape. (deps: react-dom)
 
-## Components (48)
+## Components (49)
 
 - **AccordionGallery** — Panels expand on hover or focus, revealing parallax imagery and captions. (deps: gsap)
 - **AnimatedList** — A scrolling list whose rows spring into view, with a gliding selection and arrow keys. (deps: @hugeicons/react,@hugeicons/core-free-icons)
@@ -121,6 +121,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **InfiniteSpiral** — An endlessly looping 3D helix of images with adjustable motion, depth and spacing. (deps: none)
 - **Lanyard** — Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip. (deps: three)
 - **LineSidebar** — Static list navigation with a cursor-proximity effect that shifts and highlights nearby items. (deps: none)
+- **LiquidDrag** — Drag through a carousel of images and titles that bend like glass under your pointer. (deps: none)
 - **MagicBento** — A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave. (deps: @hugeicons/react,@hugeicons/core-free-icons)
 - **Masonry** — A masonry gallery that springs into place, reflows as it resizes and opens images in a lightbox. (deps: react-dom,@hugeicons/react,@hugeicons/core-free-icons)
 - **ModelViewer** — A product-style 3D model viewer that frames itself and floats over a soft shadow. (deps: @react-three/fiber,@react-three/drei,three)
@@ -195,7 +196,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 
 - **AcidSquares** — A rolling field of glossy squares that ripples under two drifting colored lights. (deps: none)
 - **AeroShards** — Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges. (deps: vgpu)
-- **Antigravity** — A field of particles that lifts into a glowing ring around the cursor and bursts outward on click. (deps: none)
+- **Antigravity** — Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity. (deps: none)
 - **Aurora** — A soft, calm aurora that flows across the top of the page and drifts toward the cursor. (deps: none)
 - **Balatro** — The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools. (deps: none)
 - **Ballpit** — A soft-lit pit of physics balls you can shove with the cursor, grab, throw and blast apart. (deps: none)
