@@ -114,7 +114,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **FlyingPosters** — 3D posters that twist and flip as you scroll or drag through an endless column. (deps: none)
 - **Folder** — Folder that drops its flap open or swings open like a book, with pages you can pick. (deps: none)
 - **GlassIcons** — Liquid glass icons that bend the color behind them, for app grids, docks and social links. (deps: none)
-- **GlassSurface** — Apple-style liquid glass that bends what is behind it, in a rounded panel or any logo shape. (deps: none)
+- **GlassSurface** — Apple-style liquid glass that bends, blurs and lights up whatever is behind it, in any browser and any shape. (deps: none)
 - **GooeyNav** — A navigation bar whose active pill breaks into goo that flows over to the item you pick. (deps: none)
 - **HoloCard** — Collectible trading card with a real holographic foil and glitter that sparkles as it tilts. (deps: none)
 - **InfiniteMenu** — A draggable sphere of image tiles that snaps the nearest one forward and shows its title. (deps: none)
