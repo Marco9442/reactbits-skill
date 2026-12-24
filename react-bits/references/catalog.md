@@ -1,6 +1,6 @@
 # React Bits Component Catalog
 
-241 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
+242 components. Supported variant names: JS-CSS, JS-TW, TS-CSS, TS-TW; check the live registry for availability. Generated from https://reactbits.dev/llms.txt + https://reactbits.dev/r/registry.json by `scripts/gen-catalog.mjs` — do not hand-edit, regenerate instead.
 
 Dependencies below summarize TS-TW metadata; the fetched variant is authoritative. Paths below use SKILL_DIR, the absolute directory containing SKILL.md. Run from the target project root.
 
@@ -9,7 +9,7 @@ Format: `Name — one-line description (deps: ...)`. Fetch with:
 node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/components
 ```
 
-## Text Animations (33)
+## Text Animations (34)
 
 - **ASCIIText** — Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click. (deps: none)
 - **BlurText** — Text starts blurred then crisply resolves for a soft-focus reveal effect. (deps: motion)
@@ -25,6 +25,7 @@ node "$SKILL_DIR/scripts/rb-add.mjs" <Name> --variant TS-TW --dest src/component
 - **GlitchText** — RGB split and distortion glitch effect with jitter effects. (deps: none)
 - **GradientText** — Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan. (deps: none)
 - **MaskedHeading** — A headline with a drifting colour mesh or image showing through, revealed word by word. (deps: gsap)
+- **NeonText** — Any text as a realistic neon sign, with glowing glass tubes, flicker and an optional acrylic backing. (deps: none)
 - **ParticleText** — Text assembles from drifting particles that scatter and reform on demand. (deps: none)
 - **RotatingText** — Cycles through multiple phrases with 3D rotate / flip transitions. (deps: motion)
 - **ScrambledText** — Detects cursor position and applies a distortion effect to text. (deps: gsap)
